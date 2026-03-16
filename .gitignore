@@ -1,0 +1,31 @@
+# Composer dependencies
+/vendor/
+composer.lock
+
+# Docker volumes / Database Data
+/mysql/
+
+# Lốc, cache và thư mục tạm
+*.log
+/tmp/
+/temp/
+/.cache/
+
+# IDE và Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# File cấu hình chứa mật khẩu nhạy cảm (Tùy chọn: bạn có thể bỏ comment dòng dưới nếu không muốn push file config.php lên Git)
+# config.php
